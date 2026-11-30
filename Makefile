@@ -1,13 +1,16 @@
 .DEFAULT_GOAL := help
 
-.PHONY: help build install clean update-upstream
+.PHONY: help all build install clean update-upstream
 
 help:
 	@echo "ravn-webapps-arch Maintainer Commands:"
+	@echo "  make all             - Clean, update from upstream, build and install in one pass"
 	@echo "  make build           - Build package with makepkg"
 	@echo "  make install         - Build and install locally (makepkg -si)"
 	@echo "  make update-upstream - Check and update PKGBUILD from upstream"
 	@echo "  make clean           - Clean build artifacts"
+
+all: clean update-upstream build install
 
 build:
 	makepkg -s --noconfirm
