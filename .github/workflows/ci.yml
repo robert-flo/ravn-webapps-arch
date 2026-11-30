@@ -21,8 +21,9 @@ jobs:
       - name: Validate PKGBUILD, .SRCINFO and scripts
         run: |
           set -Eeuo pipefail
-          bash -n PKGBUILD scripts/*.sh
-          shellcheck -S warning scripts/*.sh
+          bash -n PKGBUILD scripts/*.sh tests/*.sh
+          shellcheck -S warning scripts/*.sh tests/*.sh
+          bash tests/*.sh
           useradd --create-home builder
           chown -R builder:builder "$GITHUB_WORKSPACE"
           su builder --shell /bin/bash --command "cd '$GITHUB_WORKSPACE' && makepkg --printsrcinfo" > /tmp/generated.SRCINFO

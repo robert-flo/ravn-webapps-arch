@@ -19,8 +19,7 @@ install:
 	makepkg -si --noconfirm
 
 update-upstream:
-	scripts/check_upstream.sh
-	scripts/update_package.sh
+	scripts/update-local.sh
 	makepkg --printsrcinfo > .SRCINFO
 
 clean:
