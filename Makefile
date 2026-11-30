@@ -4,13 +4,13 @@
 
 help:
 	@echo "ravn-webapps-arch Maintainer Commands:"
-	@echo "  make all             - Update PKGBUILD from upstream, build and install in one pass"
+	@echo "  make all             - Clean, update from upstream, build and install in one pass"
 	@echo "  make build           - Build package with makepkg"
 	@echo "  make install         - Build and install locally (makepkg -si)"
 	@echo "  make update-upstream - Check and update PKGBUILD from upstream"
 	@echo "  make clean           - Clean build artifacts"
 
-all: update-upstream build install
+all: clean update-upstream build install
 
 build:
 	makepkg -s --noconfirm
