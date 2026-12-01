@@ -1,3 +1,4 @@
+# Lo manda robert-flo/pj-template-arch (plantillas/hijo/workflows/ci.yml); no lo edites en el hijo.
 name: ci
 on: [push, pull_request]
 
