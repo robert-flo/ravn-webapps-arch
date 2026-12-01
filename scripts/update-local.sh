@@ -3,6 +3,7 @@
 # Orquestación local del flujo update-upstream: revisa upstream y solo llama a
 # update_package.sh cuando check_upstream.sh reporta un cambio, con las mismas
 # variables que le pasa el workflow. makepkg queda a cargo del Makefile.
+# Lo manda pj-template-arch (plantillas/hijo/scripts); no lo edites en el hijo.
 
 set -Eeuo pipefail
 
