@@ -1,7 +1,7 @@
 # Maintainer: Roberto Flores <robert-flo>
 pkgname=ravn-webapps
 pkgver=1.1.10
-pkgrel=2
+pkgrel=3
 pkgdesc='Universal web application launchers, icons and runtime launcher for the RaVN workstation'
 arch=('any')
 url='https://github.com/robert-flo/ravn-webapps'

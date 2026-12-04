@@ -1,7 +1,7 @@
 pkgbase = ravn-webapps
 	pkgdesc = Universal web application launchers, icons and runtime launcher for the RaVN workstation
 	pkgver = 1.1.10
-	pkgrel = 2
+	pkgrel = 3
 	url = https://github.com/robert-flo/ravn-webapps
 	arch = any
 	license = MIT
