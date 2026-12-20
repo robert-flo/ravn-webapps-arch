@@ -1,6 +1,6 @@
 # Maintainer: Roberto Flores <robert-flo>
 pkgname=ravn-webapps
-pkgver=1.1.14
+pkgver=1.1.15
 pkgrel=1
 pkgdesc='Universal web application launchers, icons and runtime launcher for the RaVN workstation'
 arch=('any')
@@ -19,7 +19,7 @@ source=(
   "${pkgname}-${pkgver}.tar.gz::${url}/archive/refs/tags/v${pkgver}.tar.gz"
 )
 sha256sums=(
-  'c62dcd90c12e8bb71ff9b63fc18231d6336a55548ba575c22061643483f4df16'
+  '63322098d33cea9a5221d57d4d9a6a0520a633f5a130a538d9fa566ea0ec9e35'
 )
 
 package() {
